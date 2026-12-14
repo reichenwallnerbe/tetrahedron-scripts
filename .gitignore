@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+results/*.pkl
+*.log
+checks/kappa_sphere_quad
+checks/mc_kappa
+checks/mc_boundary_and_vertices
+checks/mc_facets
